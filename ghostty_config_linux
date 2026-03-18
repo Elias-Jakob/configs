@@ -1,0 +1,11 @@
+keybind = ctrl+h=goto_split:left
+keybind = ctrl+j=goto_split:down
+keybind = ctrl+k=goto_split:up
+keybind = ctrl+l=goto_split:right
+keybind = ctrl+arrow_down=resize_split:down,10
+keybind = ctrl+arrow_left=resize_split:left,10
+keybind = ctrl+arrow_right=resize_split:right,10
+keybind = ctrl+arrow_up=resize_split:up,10
+keybind = ctrl+d=new_split:right
+keybind = ctrl+shift+d=new_split:down
+keybind = ctrl+w=close_surfac
